@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lu-entity-check"
+version = "0.1.0"
+description = "Check one saved Luxembourg entity identifier offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["luxembourg", "entity", "identifier", "check-digit", "modulus-11", "offline"]
+
+[project.scripts]
+lu-entity-check = "lu_entity_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/lu-entity-check"
+Issues = "https://github.com/bde-labs/lu-entity-check/issues"
+
+[tool.setuptools]
+packages = ["lu_entity_check"]
